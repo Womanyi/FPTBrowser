@@ -52,7 +52,7 @@
 
 ## 下载与安装
 
-从 [GitHub Releases](https://github.com/Womanyi/FPTBrowser/releases/latest) 下载最新 APK（本版本为 `v1.0.3` / `涟舟FTP-v1.0.3.apk`）。
+从 [GitHub Releases](https://github.com/Womanyi/FPTBrowser/releases/latest) 下载最新 APK（本版本为 `v1.0.3` / `LianzhouFTP-v1.0.3.apk`）。
 
 - 最低 Android 7.1（API 25），targetSdk 34，兼容到 Android 16。
 - 通用 APK，不区分 ABI；不包含 native so。
@@ -60,7 +60,7 @@
 - SHA-256 与 APK 一同发布在 Release 中。
 
 ```powershell
-adb install -r .\涟舟FTP-v1.0.3.apk
+adb install -r .\LianzhouFTP-v1.0.3.apk
 ```
 
 ---
